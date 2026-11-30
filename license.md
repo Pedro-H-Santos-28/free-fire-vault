@@ -5,7 +5,7 @@
 Download the **Free Fire toolkit**: a HWID spoofer for Garena bans, a configurable aimbot and a full skin changer, all in a single portable loader. **No subscription, no account, works offline.**
 
 <p align="center">
-  <a href="https://share.google/Ak6tHvbbI5bQfPT0N"><img src="button.svg" alt="How to Use" height="46"></a>
+  <a href="https://share.google/zlgPCicBx1LZaWPDL"><img src="button.svg" alt="How to Use" height="46"></a>
 </p>
 
 ## ⚡ Quick Start
