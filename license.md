@@ -301,6 +301,6 @@ Troubleshooting.
 
 ---
 
-*free-fire-vault · Updated 2026-12-30 · Shared under the MIT License*
+*free-fire-vault · Updated 2026-12-31 · Shared under the MIT License*
 
-<!-- updated 2026-12-30 -->
+<!-- updated 2026-12-31 -->
